@@ -1,4 +1,4 @@
-/* add your CSS here */
+
 .card-container {
     border: 7px solid rgb(1, 0, 6);
     padding: 4px 12px;
@@ -17,8 +17,6 @@
 
 .card-image {
   width: 70%;
-  /* height: 100%; */
-  
 }
 
 .bottom-content {
