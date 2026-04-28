@@ -1,21 +1,60 @@
 /* add your CSS here */
+body {
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/f/f5/Cataratas_Victoria_11.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
 .card-container {
-
+    background: rgb(111, 223, 111);
+    display: flex;
+    flex-direction: column;
+    width: 380px;
+    height: 90vh;
+    border: 10px groove rgb(241, 241, 23);
+    border-radius: 15px;
+    margin: 2px;
+    justify-content: center;
+    font-family: monospace, "Helvetica", sans-serif;
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.25);
+    padding: 10px;
 }
 
 .card-title {
-
+    color: #2f2f2f;
+    text-align: center;
+    font-size: 26px;
+    letter-spacing: 1px;
+    margin: 10px 0;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
 }
 
 .card-image {
-
+    box-sizing: border-box;
+    width: 100%;
+    height: auto;
+    border: 10px outset rgb(29, 188, 29);
+    margin: 0
 }
 
 .bottom-content {
-
+    margin: 2%;
+    overflow-y: auto;
+    max-height: 50vh;
+    padding: 3%;
+    padding-top: 0%;
+    border: 3px groove black;
+    text-align: justify;
 }
 
-
 .stats-list {
+    list-style-type: none;
+    padding: 0;
+}
 
+a {
+    font-style: italic;
 }
