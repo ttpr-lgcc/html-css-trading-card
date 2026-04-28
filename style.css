@@ -1,21 +1,58 @@
 /* add your CSS here */
-.card-container {
+body {
+    background: linear-gradient(to right, #e6f0ff, #ffffff );
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    display: flex;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+
+.card-container {    
+    background-color: #ffffff;
+    width: 320px;
+    padding: 15px;
+    border: 1px solid #cce0ff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 102, 255, 0.2);
 
 }
 
 .card-title {
-
+    color: #003366;
+    font-size: 24px;
+    margin-bottom: 10px;
 }
 
 .card-image {
+    width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+    border: 2px solid #cce0ff;
 
 }
 
 .bottom-content {
+    border: 1px solid #cce0ff;
+    padding: 10px;
+    margin-top: 10px;
+    background-color: #f5faff;
 
 }
 
 
 .stats-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
 
+}
+
+.stats-list li {
+    margin-bottom: 5px;
+    color: #555;
 }
