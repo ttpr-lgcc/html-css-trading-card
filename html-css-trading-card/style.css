@@ -1,0 +1,63 @@
+/* add your CSS here */
+
+body {
+    background: linear-gradient(to right, #1e1e1e, #2c3e50);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.card-container {
+    width: 320px;
+    margin: 40px auto;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+h3 {
+    text-align: center;
+    color: goldenrod;
+    margin: 15px 0;
+    font-size: 22px;
+    letter-spacing: 1px;
+    font-family:'Times New Roman', Times, serif;
+}
+
+
+.card-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.bottom-content {
+    padding: 15px;
+    text-align: left;
+}
+
+.stats-list {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+}
+
+.stats-list li {
+    padding: 6px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.listSpan {
+    font-style: italic;
+    font-weight: 100;
+}
+
+.listTag {
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+a {
+    color: darkblue;
+}
