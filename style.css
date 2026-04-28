@@ -1,21 +1,31 @@
-/* add your CSS here */
-.card-container {
 
+.card-container {
+    border: 7px solid rgb(1, 0, 6);
+    padding: 4px 12px;
+    width: 18%;
+    margin: 0 auto;
+    background-color:rgb(172, 147, 117) ;
+    border-radius: 20px;
+    font-size: 0.8em;
 }
 
 .card-title {
-
+  color: rgb(93, 2, 103);
+  text-align: left;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 .card-image {
-
+  width: 70%;
 }
 
 .bottom-content {
-
+border: 2pt solid ;
+padding: 10px;
 }
 
 
 .stats-list {
-
+ list-style: none;
+ padding: 0;
 }
