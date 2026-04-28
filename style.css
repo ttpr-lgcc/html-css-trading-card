@@ -1,21 +1,53 @@
 /* add your CSS here */
-.card-container {
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: lightgray;
+}
 
+.card-container {
+    width: 500px;
+    border-style: solid;
+    border-radius: 2%;
+    background-color: white;
 }
 
 .card-title {
-
+    font-size: 2rem;
+    text-align: center;
+    margin:0.2em;
 }
 
 .card-image {
-
+    max-width: 95%;
+    display: block;
+    margin: 0 auto;
 }
 
 .bottom-content {
-
+    border-style: solid;
+    border-radius: inherit;
+    margin:10px;
+    padding: 10px;
 }
 
+.fact-paragraph{
+    font-style: italic;
+}
 
 .stats-list {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    list-style: none;
+}
 
+.stats-list label{
+    font-weight: bold;
+    font-size: 120%;
+}
+.description{
+    line-height: 110%;
+    
 }
