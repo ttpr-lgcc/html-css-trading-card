@@ -1,21 +1,31 @@
 /* add your CSS here */
-.card-container {
+/*https://flexboxfroggy.com/
 
+https://cssgridgarden.com/*/
+.card-container {
+    border-style: groove;
+    margin: 2%;
+    width:315px;
 }
 
 .card-title {
-
+    padding:0% 3%;
 }
 
 .card-image {
-
+    width: 300px;
+    margin:2%;
 }
 
 .bottom-content {
-
+    justify-content: center;
+    border-style: groove;
+    margin: 2%;
+    padding:3%;
 }
 
 
 .stats-list {
-
+    padding: 0;
+    list-style-type: none;
 }
