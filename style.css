@@ -1,21 +1,37 @@
 /* add your CSS here */
 .card-container {
-
+    display: flex;
+    flex-wrap: wrap;
+    border-style: groove;
+    width: 315px;
+    border: 2 px solid black;
+    background:linear-gradient(to right, #096943,#099C22,#096963);
 }
 
 .card-title {
-
+    text-align: center;
+    font-family: "Brush Script MT", cursive;
+    margin: 2%;
+    
 }
 
 .card-image {
-
+    width: 300px;
+    margin: 2%;
 }
 
 .bottom-content {
-
+    border-style: groove;
+    margin: 2%;
+    padding: 3%;
+    word-wrap: break-word;
+    text-align: justify;
 }
 
 
 .stats-list {
-
+    list-style-type: none;
+    text-align: left;
+    padding: 0;
+    font-family: "Impact", sans-serif;
 }
